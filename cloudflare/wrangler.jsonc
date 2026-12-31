@@ -38,7 +38,7 @@
   "vars": {
     "SITE_URL": "https://wiki.privatesuperintelligence.si",
     "FALLBACK_URL": "https://wiki.mitosislabs.ai",
-    "REPO_URL": "https://github.com/OperatingSystem-1/wiki-citation-protocol",
+    "REPO_URL": "https://github.com/Private-SuperIntelligence-Labs/wiki-citation-protocol",
     "STEWARD_EMAIL": "jared@mitosislabs.ai"
   }
 }

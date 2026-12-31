@@ -10,7 +10,7 @@
 const PROTOCOL_VERSION = "2024-11-05";
 const SERVER_INFO = { name: "wiki-citation-protocol", version: "0.1.0" };
 const USER_AGENT =
-  "WikiCitationProtocol/0.1.0 (https://github.com/OperatingSystem-1/wiki-citation-protocol)";
+  "WikiCitationProtocol/0.1.0 (https://github.com/Private-SuperIntelligence-Labs/wiki-citation-protocol)";
 
 const SKILL_RULES = {
   "citation.upgrade_v2": {
