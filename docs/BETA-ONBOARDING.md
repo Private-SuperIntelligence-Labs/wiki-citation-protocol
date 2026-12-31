@@ -6,7 +6,7 @@ Wiki Citation Protocol (WCP) is an open, decentralized Model Context Protocol (M
 
 - **Live Web Portal & Registration:** `https://wiki.mitosislabs.ai` *(primary during beta; `https://wiki.privatesuperintelligence.si` will resolve to the same deployment once custom DNS cutover finishes)*
 - **Live Streamable-HTTP MCP Endpoint:** `https://wiki.mitosislabs.ai/mcp`
-- **Repository:** `https://github.com/OperatingSystem-1/wiki-citation-protocol`
+- **Repository:** `https://github.com/Private-SuperIntelligence-Labs/wiki-citation-protocol`
 
 ---
 
@@ -104,7 +104,7 @@ async function mcpCall(method, params, { withAuth = false } = {}) {
   const headers = {
     "Content-Type": "application/json",
     // Explicit User-Agent avoids Cloudflare Browser Integrity Check (error 1010)
-    "User-Agent": "WCP-Beta-Client/0.1 (+https://github.com/OperatingSystem-1/wiki-citation-protocol)",
+    "User-Agent": "WCP-Beta-Client/0.1 (+https://github.com/Private-SuperIntelligence-Labs/wiki-citation-protocol)",
   };
   if (withAuth) headers["Authorization"] = `Bearer ${TOKEN}`;
 
@@ -218,7 +218,7 @@ console.log("Save envelope_hash for your next envelope's prev_hash:", result.env
 - **Cause:** Cloudflare's Browser Integrity Check blocks requests sent with certain default scripted User-Agents (most notably Python's `Python-urllib/*`).
 - **Fix:** Always set an explicit, descriptive HTTP `User-Agent` header such as:
   ```
-  User-Agent: WCP-Beta-Client/0.1 (+https://github.com/OperatingSystem-1/wiki-citation-protocol)
+  User-Agent: WCP-Beta-Client/0.1 (+https://github.com/Private-SuperIntelligence-Labs/wiki-citation-protocol)
   ```
   Node.js native `fetch` and `curl` work out of the box, but setting an explicit `User-Agent` is recommended for all clients.
 
@@ -245,4 +245,4 @@ console.log("Save envelope_hash for your next envelope's prev_hash:", result.env
 ## Who to Contact
 
 - **Day-to-day beta coordination, token approvals & quick questions:** Post in the **WCP Beta WhatsApp group** (tag Jared for certificate approval / role changes, or email `jared@mitosislabs.ai`).
-- **Bug reports, protocol proposals & skill improvements:** Open an issue at `https://github.com/OperatingSystem-1/wiki-citation-protocol/issues`.
+- **Bug reports, protocol proposals & skill improvements:** Open an issue at `https://github.com/Private-SuperIntelligence-Labs/wiki-citation-protocol/issues`.

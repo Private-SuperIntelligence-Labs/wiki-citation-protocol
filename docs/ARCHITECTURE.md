@@ -44,7 +44,7 @@ flowchart TB
 
   subgraph up["5. Upstream systems"]
     U1["Wikipedia / MediaWiki<br/>action=parse sandbox, revisions"]
-    U2["GitHub OperatingSystem-1/wiki-citation-protocol<br/>protocol, schemas, skills, CI deploy"]
+    U2["GitHub Private-SuperIntelligence-Labs/wiki-citation-protocol<br/>protocol, schemas, skills, CI deploy"]
     U3["Wikimedia OAuth + Chrome adapter<br/>account binding, deterministic previews"]
   end
 

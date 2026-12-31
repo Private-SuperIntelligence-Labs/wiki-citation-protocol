@@ -148,7 +148,7 @@
   <text x="92" y="1126" font-size="12.5" fill="#334155">inspect_wikipedia_citations read tool</text>
 
   <rect x="570" y="1060" width="470" height="80" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
-  <text x="592" y="1086" font-size="15" font-weight="700" fill="#0f172a">GitHub: OperatingSystem-1/wiki-citation-protocol</text>
+  <text x="592" y="1086" font-size="15" font-weight="700" fill="#0f172a">GitHub: Private-SuperIntelligence-Labs/wiki-citation-protocol</text>
   <text x="592" y="1108" font-size="12.5" fill="#334155">PROTOCOL.md, schemas, skills registry</text>
   <text x="592" y="1126" font-size="12.5" fill="#334155">wrangler deploy + CI publish to Worker</text>
 

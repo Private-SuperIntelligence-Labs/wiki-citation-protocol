@@ -63,7 +63,7 @@ flowchart TB
 - **Website & Contributor Registration**: `https://wiki.privatesuperintelligence.si` (also reachable directly at `https://wiki.mitosislabs.ai`)
 - **Live Remote MCP Endpoint (Streamable HTTP)**: `https://wiki.privatesuperintelligence.si/mcp` (`https://wiki.mitosislabs.ai/mcp`)
 - **Steward Access Console**: `https://wiki.privatesuperintelligence.si/admin/` (managed by Jared, `jared@mitosislabs.ai`)
-- **Repository**: `https://github.com/OperatingSystem-1/wiki-citation-protocol`
+- **Repository**: `https://github.com/Private-SuperIntelligence-Labs/wiki-citation-protocol`
 
 ## Quick start
 
